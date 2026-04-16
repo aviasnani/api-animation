@@ -61,5 +61,20 @@ This project was built to bridge that gap using **visual learning + simulation**
 - CSS-in-JS styling
 
 ---
+## Contributing
 
+Contributions are welcome!
+
+If you'd like to improve this project:
+- Fork the repo
+- Create a new feature branch
+- Submit a pull request
+
+You are welcome to fork this project and add more features or extend the architecture with additional system design concepts.
+
+Ideas for contributions:
+- New API scenarios
+- Improved animations
+- Better system design simulations
+- UI/UX enhancements
 
