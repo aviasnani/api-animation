@@ -62,4 +62,4 @@ This project was built to bridge that gap using **visual learning + simulation**
 
 ---
 
-## Project Structure (example)
+
