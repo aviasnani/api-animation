@@ -1,16 +1,65 @@
-# React + Vite
+#  API Flow Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application that visually simulates how APIs work in real-world systems — from client requests to backend processing, database interactions, and external API calls.
 
-Currently, two official plugins are available:
+This project is designed to help developers **understand backend systems intuitively** through animation, logs, and step-by-step request flow visualization.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> Add your screen recording or GIF here  
+> `./demo.mp4` or `./demo.gif`
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  Features
+
+-  Visual simulation of API request lifecycle
+-  Client → API Gateway → Backend → Database → External API flow
+-  Live request logs with timing and status updates
+-  Request/response inspection (status codes, payload flow)
+-  Multiple scenarios:
+-  Order system (Pizza order flow)
+-  Authentication (Login flow)
+- Search system (Query processing)
+- Step-by-step animated execution
+- Responsive UI for better viewing experience
+
+---
+
+##  Why this project?
+
+Most developers learn APIs theoretically, but struggle to visualize:
+
+- How requests actually move through systems
+- What happens inside backend services
+- How databases and external APIs interact
+- How responses are generated and returned
+
+This project was built to bridge that gap using **visual learning + simulation**.
+
+---
+
+## What it demonstrates
+
+- API architecture fundamentals
+- Client-server communication
+- Backend request processing flow
+- Database interactions
+- External API integration flow
+- System design basics (simplified)
+
+---
+
+##  Tech Stack
+
+- React.js
+- Framer Motion (animations)
+- SVG for flow visualization
+- JavaScript (ES6+)
+- CSS-in-JS styling
+
+---
+
+## Project Structure (example)
